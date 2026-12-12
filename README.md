@@ -1,15 +1,14 @@
-# 🛒 ShopSphere – E-Commerce Database Management System (MySQL)
+# ShopSphere – E-Commerce Database Management System (MySQL)
 
 A fully normalized (3NF) relational database for an online store, built in **MySQL 8**.
 It goes beyond basic CRUD: business rules are enforced inside the database using
 **constraints, triggers, stored procedures with transactions**, and the data is analysed with
 **CTEs and window functions**.
 
-![MySQL](https://img.shields.io/badge/MySQL-8.0-blue) ![SQL](https://img.shields.io/badge/Language-SQL-orange) ![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
-## ✨ Features
+##  Features
 
 | Area | What's implemented |
 |------|--------------------|
@@ -24,7 +23,7 @@ It goes beyond basic CRUD: business rules are enforced inside the database using
 
 ---
 
-## 🗂️ ER Diagram
+## ER Diagram
 
 ```mermaid
 erDiagram
@@ -69,7 +68,7 @@ erDiagram
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 shopsphere-sql-dbms/
@@ -91,7 +90,7 @@ shopsphere-sql-dbms/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 **Requirements:** MySQL 8.0+ (or MySQL Workbench / XAMPP with MySQL 8)
 
@@ -118,7 +117,7 @@ mysql -u root -p shopsphere < sql/08_demo_transactions.sql
 
 ---
 
-## 🔍 Sample Usage
+## Sample Usage
 
 ```sql
 -- Place an order using stored procedures (stock + total are updated by triggers)
@@ -149,7 +148,7 @@ FROM monthly;
 
 ---
 
-## 🧠 Concepts Demonstrated
+## Concepts Demonstrated
 
 `DDL/DML` · `Primary & Foreign Keys` · `Normalization (1NF-3NF)` · `JOINs (inner, left, self, anti)` ·
 `Subqueries & CTEs` · `Window Functions (RANK, NTILE, LAG, SUM OVER)` · `Views` · `Stored Procedures` ·
@@ -158,14 +157,10 @@ FROM monthly;
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 - Role-based access control (`CREATE ROLE`, `GRANT`) for admin / analyst / customer users
 - Table partitioning for `orders` by year
 - A Python/Flask or Node.js REST API on top of this database
 - Dockerfile with `docker-compose` for one-click setup
 
-## 👩‍💻 Author
-**Sanchari Dey** – B.Tech CSE
 
-## 📄 License
-MIT – free to use for learning.
